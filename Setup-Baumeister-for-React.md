@@ -8,9 +8,9 @@ npm i -D eslint-plugin-react babel-plugin-transform-react-jsx
 npm rm -S jquery popper.js
 ```
 
-We still need the CSS provided by Bootstrap. It’s up to you how to handle the JavaScript part. You might pull in on of the React Bootstrap adaptions. Like [React-Bootstrap](https://react-bootstrap.github.io/) or [reactstrap](https://reactstrap.github.io/).
+_**Note:** We still need the CSS provided by Bootstrap. It’s up to you how to handle the JavaScript part. You might pull in on of the React Bootstrap adaptions like [React-Bootstrap](https://react-bootstrap.github.io/) or [reactstrap](https://reactstrap.github.io/)._
 
-2. ## Updating .babelrc
+## 2. Updating /.babelrc
 
 Add `transform-react-jsx` to the plugins:
 
@@ -21,7 +21,7 @@ Add `transform-react-jsx` to the plugins:
  		"transform-object-rest-spread",
 ```
 
-3. ## Updating .eslintrc
+## 3. Updating /.eslintrc
 
 ```diff
  {
@@ -42,7 +42,14 @@ Add `transform-react-jsx` to the plugins:
 +    }
 ```
 
-4. ## Updating baumeister.json
+## 4. Updating /baumeister.json
+
+Set `useHandlebars` to `false`:
+
+```diff
+-  "useHandlebars": true,
++  "useHandlebars": false,
+```
 
 Remove jQuery from the `ProvidePlugin` settings:
 
@@ -54,9 +61,16 @@ Remove jQuery from the `ProvidePlugin` settings:
 +    "ProvidePlugin": {}
 ```
 
-Set `useHandlebars` to `false`
+## 5. Updating /build/webpack/config.dev-server.js
 
-## Updating markup
+```diff
+	port: isDevMode() ? 3000 : 3001,
+-	overlay: true
++	overlay: true,
++	historyApiFallback: true
+```
+
+## 6. Updating markup
 
 1. Remove handlebars files from `/src`
 2. Create an empty `/src/index.html` file
@@ -68,7 +82,7 @@ Set `useHandlebars` to `false`
 <div id="root" />
 ```
 
-## Updating index.js
+## 7. Updating index.js
 
 Replace importing Bootstrap with:
 
