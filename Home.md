@@ -8,6 +8,6 @@ The Wiki contains additional reading material like »How Tos« or »Tutorials wh
 
 It’s not complicated, but beside adding a few dependencies there are a few configuration steps involved. Here are some step by step guides.
 
-* React
+* [React](../Setup-Baumeister-for-React)
 
 
