@@ -75,14 +75,11 @@ Remove jQuery from the `ProvidePlugin` settings:
 ## 6. Updating markup
 
 1. Remove handlebars files from `/src`
-2. Create an empty `/src/index.html` file
-3. Copy the content of `src/handlebars/layouts/default.hbs` to `/src/index.html`
-4. Replace `{{{contents}}}` with `<div class="container"><div id="root" /></div>`
-5. Delete `src/handlebars/`
-
-```html
-<div id="root" />
-```
+1. Create an empty `/src/index.html` file
+1. Copy the content of `src/handlebars/layouts/default.hbs` to `/src/index.html`
+1. Replace `{{{contents}}}` with `<div class="container"><div id="root" /></div>`
+1. Add `<base href="/">` to the `<head>`
+1. Delete `src/handlebars/`
 
 ## 7. Updating index.js
 
