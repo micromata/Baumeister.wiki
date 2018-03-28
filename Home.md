@@ -4,7 +4,7 @@ The main documentation is stored in Baumeisters [README](https://github.com/micr
 
 The Wiki contains additional reading material like »How Tos« or »Tutorials which aren’t suitable to the the Readme.
 
-## Setup Baumeister to be used with Single page Frameworks
+## Setup Baumeister to be used with single page app frameworks
 
 It’s not complicated, but beside adding a few dependencies there are a few configuration steps involved. Here are some step by step guides.
 
