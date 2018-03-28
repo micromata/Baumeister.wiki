@@ -8,6 +8,8 @@ npm i -D eslint-plugin-react babel-plugin-transform-react-jsx
 npm rm -S jquery popper.js
 ```
 
+We still need the CSS provided by Bootstrap. It’s up to you how to handle the JavaScript part. You might pull in on of the React Bootstrap adaptions. Like [React-Bootstrap](https://react-bootstrap.github.io/) or [reactstrap](https://reactstrap.github.io/).
+
 2. ## Updating .babelrc
 
 Add `transform-react-jsx` to the plugins:
