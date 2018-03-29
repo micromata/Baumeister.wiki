@@ -6,7 +6,7 @@ Here are the steps you need to fulfil to get a nicely configured React up and ru
 
 ```bash
 npm i -S react react-dom
-npm i -D eslint-plugin-react babel-plugin-transform-react-jsx
+npm i -D eslint-plugin-react babel-plugin-transform-react-jsx babel-plugin-transform-class-properties
 npm rm -S jquery popper.js
 ```
 
@@ -19,6 +19,7 @@ Add `transform-react-jsx` to the plugins:
 ```diff
  	"plugins": [
  		"syntax-dynamic-import",
++		"transform-class-properties",
 +		"transform-react-jsx",
  		"transform-object-rest-spread",
 ```
