@@ -5,7 +5,7 @@ Here are the steps you need to fulfil to get a nicely configured React up and ru
 ## 1. Add (and remove) dependencies
 
 ```bash
-npm i -S react react-dom
+npm i -S react react-dom prop-types
 npm i -D eslint-plugin-react babel-plugin-transform-react-jsx babel-plugin-transform-class-properties
 npm rm -S jquery popper.js
 ```
