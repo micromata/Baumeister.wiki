@@ -69,7 +69,7 @@ Remove jQuery from the `ProvidePlugin` settings:
 	port: isDevMode() ? 3000 : 3001,
 -	overlay: true
 +	overlay: true,
-+	historyApiFallback: true
++	historyApiFallback: true,
 ```
 
 ## 6. Updating markup
