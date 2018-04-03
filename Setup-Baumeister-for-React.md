@@ -66,9 +66,7 @@ Remove jQuery from the `ProvidePlugin` settings:
 ## 5. Updating /build/webpack/config.dev-server.js
 
 ```diff
-	port: isDevMode() ? 3000 : 3001,
--	overlay: true
-+	overlay: true,
+	overlay: true,
 +	historyApiFallback: true,
 ```
 
