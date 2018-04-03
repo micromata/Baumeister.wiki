@@ -1,4 +1,4 @@
-_This guide is based on the latest Baumeister [v3.0.0-beta.1](https://github.com/micromata/Baumeister/releases)_
+_This guide is based on the latest Baumeister `v3.0.0`_
 
 Here are the steps you need to fulfil to get a nicely configured React up and running.
 
