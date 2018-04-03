@@ -14,7 +14,7 @@ _**Note:** We still need the CSS provided by Bootstrap. It’s up to you how to 
 
 ## 2. Updating /src/app.babelrc
 
-Add `transform-react-jsx` to the plugins:
+Add installed plugins:
 
 ```diff
  	"plugins": [
