@@ -2,12 +2,10 @@
 
 The main documentation is stored in Baumeister’s [README](https://github.com/micromata/Baumeister/blob/master/README.md) file. 
 
-The Wiki contains additional reading material like »How Tos« or Tutorials which aren’t suitable to the the Readme.
+The Wiki contains additional reading material like »How Tos« and Tutorials which aren’t suitable for the Readme.
 
-## Setup Baumeister to be used with single page app frameworks
+## Setup Baumeister - best for single page app frameworks
 
-It’s not complicated, but there are a few important configuration steps to take along with adding a few dependencies. Here are some step by step guides.
+It’s not complicated, but there are a few important configuration steps to make along with adding a few dependencies. Here are the step by step guides.
 
 * [React](Setup-Baumeister-for-React)
-
-
