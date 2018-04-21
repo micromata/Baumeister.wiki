@@ -1,6 +1,6 @@
-_This guide is based on the latest Baumeister `v3.0.0`_
+_This guide is based on the latest version of Baumeister `v3.0.0`_
 
-Here are the steps you need to fulfil to get a nicely configured React up and running.
+Here are the steps you need to fulfil to get a nicely configured React app up and running.
 
 ## 1. Add (and remove) dependencies
 
@@ -10,7 +10,7 @@ npm i -D eslint-plugin-react babel-plugin-transform-react-jsx babel-plugin-trans
 npm rm -S jquery popper.js
 ```
 
-_**Note:** We still need the CSS provided by Bootstrap. It’s up to you how to handle the JavaScript part. You might pull in on of the React Bootstrap adaptions like [React-Bootstrap](https://react-bootstrap.github.io/) or [reactstrap](https://reactstrap.github.io/)._
+_**Note:** We still need the CSS provided by Bootstrap. It’s up to you how to handle the JavaScript part. You might pull in one of the React Bootstrap adaptions like [React-Bootstrap](https://react-bootstrap.github.io/) or [reactstrap](https://reactstrap.github.io/)._
 
 ## 2. Updating /src/app.babelrc
 
@@ -81,7 +81,7 @@ Remove jQuery from the `ProvidePlugin` settings:
 
 ## 7. Updating index.js
 
-Replace importing Bootstrap with:
+Replace imported Bootstrap with:
 
 ```javascript
 import React from 'react';
